@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Player Card */
+.player {
+    background: #111;
+    color: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+/* Album Art */
+.album-art img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    transition: transform 0.4s;
+}
+
+.album-art img:hover {
+    transform: scale(1.05);
+}
+
+/* Song Info */
+.song-info h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.song-info p {
+    font-size: 14px;
+    opacity: 0.7;
+    margin-bottom: 15px;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    height: 6px;
+    background: #333;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.progress-bar {
+    width: 30%;
+    height: 100%;
+    background: linear-gradient(90deg, #1db954, #1ed760);
+    border-radius: 10px;
+    transition: width 0.4s;
+}
+
+.progress-container:hover .progress-bar {
+    width: 70%;
+}
+
+/* Time */
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    opacity: 0.7;
+    margin-bottom: 15px;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.control {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.control:hover {
+    transform: scale(1.2);
+    color: #1db954;
+}
+
+.play {
+    background: #1db954;
+    color: black;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.play:hover {
+    background: #1ed760;
+}
